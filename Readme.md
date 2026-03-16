@@ -1,8 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=9745f5,236ad3&height=180&section=header&text=André%20Gomes&fontSize=70&animation=typewriter&fontAlignY=40" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9745f5&height=180&section=header&text=Calculadora&fontSize=70&animation=fadeIn" />
 
 ---
-# Projeto Calculadora
+## Projeto Calculadora
+voltado para por em prática conhecimentos
 
-## voltado para por em pratica conhecimentos
+<br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=236ad3,9745f5&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=9745f5&height=180&section=footer&text=Calculadora&fontSize=70&animation=fadeInreversal=true" />
